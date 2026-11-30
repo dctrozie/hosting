@@ -1,0 +1,15 @@
+
+services:
+  vantrex-runtime:
+    build: .
+    container_name: vantrex-runtime
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      VANTREX_API_KEY: ${VANTREX_API_KEY}
+      DATA_DIR: /data
+      DOCKER_HOST: unix:///var/run/docker.sock
+    volumes:
+      - ./data:/data
+      - /var/run/docker.sock:/var/run/docker.sock

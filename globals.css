@@ -1,0 +1,49 @@
+
+.upload-panel {
+  margin-bottom: 30px;
+}
+
+.upload-panel h2, .toolbar h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 18px;
+}
+
+label {
+  display: block;
+  color: #aaa;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+select {
+  width: 100%;
+  background: #111;
+  color: white;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 10px;
+  padding: 12px;
+  margin: 8px 0 15px;
+}
+
+.primary:disabled, .secondary:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.logs-panel {
+  margin-top: 25px;
+}
+
+.logs-panel pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 400px;
+  overflow: auto;
+  background: #050505;
+  border-radius: 12px;
+  padding: 15px;
+  color: #ccc;
+  font-size: 12px;
+}
